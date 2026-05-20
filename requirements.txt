@@ -1,0 +1,6 @@
+# No version pins — works on Python 3.10, 3.11, 3.12, 3.13 (32-bit or 64-bit)
+pandas
+numpy
+openpyxl
+matplotlib
+Faker
